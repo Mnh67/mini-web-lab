@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sổ Tay Từ Vựng Anh - Trung</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sổ Tay Từ Vựng Anh - Trung</h1>
+      <p>Lưu từ mới, phiên âm IPA/Pinyin và ôn tập bằng Flashcard</p>
+    </header>
+
+    <!-- Form thêm từ mới -->
+    <form id="vocab-form" class="card form-box">
+      <input type="text" id="word" placeholder="Từ vựng (VD: persistent / 坚持)" required />
+      <input type="text" id="phonetic" placeholder="Phiên âm (VD: /pərˈsɪstənt/ hoặc jiānchí)" />
+      <input type="text" id="meaning" placeholder="Nghĩa tiếng Việt" required />
+      <select id="category">
+        <option value="IELTS">IELTS</option>
+        <option value="TOEIC">TOEIC</option>
+        <option value="HSK 4">HSK 4</option>
+        <option value="Daily">Nhật ký hàng ngày</option>
+      </select>
+      <textarea id="example" rows="2" placeholder="Câu ví dụ (không bắt buộc)"></textarea>
+      <button type="submit">Thêm vào sổ tay</button>
+    </form>
+
+    <!-- Bộ lọc & Tìm kiếm -->
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="Tìm từ hoặc nghĩa..." />
+      <select id="filter-category">
+        <option value="ALL">Tất cả chủ đề</option>
+        <option value="IELTS">IELTS</option>
+        <option value="TOEIC">TOEIC</option>
+        <option value="HSK 4">HSK 4</option>
+        <option value="Daily">Nhật ký hàng ngày</option>
+      </select>
+    </div>
+
+    <!-- Khu vực hiển thị thẻ Flashcard -->
+    <div id="vocab-list" class="vocab-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
